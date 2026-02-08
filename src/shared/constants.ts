@@ -1,7 +1,7 @@
 // ─── Extension Constants ──────────────────────────────────────────────────────
 // Built by BostonAi.io | The Grace Method
 
-export const EXTENSION_NAME = 'Nexus';
+export const EXTENSION_NAME = 'ExtensionPrime';
 export const EXTENSION_VERSION = '1.0.0';
 export const EXTENSION_AUTHOR = 'BostonAi.io';
 export const EXTENSION_TAG = 'Built by BostonAi.io';

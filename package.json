@@ -1,7 +1,7 @@
 {
-  "name": "nexus-web-agent",
+  "name": "extensionprime",
   "version": "1.0.0",
-  "description": "Nexus - The Universal Web Agent. Bring Your Own AI to Every Website.",
+  "description": "ExtensionPrime - The Universal Web Agent. Bring Your Own AI to Every Website.",
   "private": true,
   "type": "module",
   "scripts": {

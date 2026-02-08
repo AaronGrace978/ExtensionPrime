@@ -60,18 +60,15 @@ export function App() {
 
   return (
     <div className="flex flex-col h-screen bg-dark-0 text-surface-3">
-      {/* Header — Mozilla Hackathon branded */}
+      {/* Header — ExtensionPrime */}
       <header className="flex items-center justify-between px-3 py-2 border-b border-dark-3 bg-dark-1">
         <div className="flex items-center gap-2">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-nexus-400">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-ep-400">
             <path d="M12 2L2 7l10 5 10-5-10-5z" />
             <path d="M2 17l10 5 10-5" />
             <path d="M2 12l10 5 10-5" />
           </svg>
-          <h1 className="text-sm font-bold firefox-flame tracking-tight">Nexus</h1>
-          <span className="text-[10px] text-nexus-400 bg-nexus-600/10 px-1.5 py-0.5 rounded border border-nexus-600/20">
-            Mozilla Hackathon
-          </span>
+          <h1 className="text-sm font-bold ep-gradient-text tracking-tight">ExtensionPrime</h1>
         </div>
         <span className="text-[9px] text-dark-4 opacity-70 tracking-wide">BostonAi.io</span>
       </header>
@@ -94,7 +91,7 @@ export function App() {
                   onClick={() => setActivityView(sub.id)}
                   className={`text-[11px] px-2.5 py-1 rounded-md transition-colors ${
                     activityView === sub.id
-                      ? 'bg-nexus-600/20 text-nexus-400'
+                      ? 'bg-ep-600/20 text-ep-400'
                       : 'text-dark-4 hover:text-surface-3'
                   }`}
                 >
@@ -122,7 +119,7 @@ export function App() {
             onClick={() => setActiveTab(tab.id)}
             className={`flex-1 flex flex-col items-center gap-0.5 py-2 transition-colors ${
               activeTab === tab.id
-                ? 'text-nexus-400'
+                ? 'text-ep-400'
                 : 'text-dark-4 hover:text-surface-3'
             }`}
           >

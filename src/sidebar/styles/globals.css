@@ -2,20 +2,20 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ─── Base Styles — Mozilla / Firefox Proton Dark ────────────────────────────── */
+/* ─── ExtensionPrime — Premium Dark Theme ───────────────────────────────────── */
 
 :root {
-  --nexus-primary: #fd7e14;          /* Firefox orange */
-  --nexus-primary-hover: #e8590c;
-  --nexus-bg: #1c1b22;              /* Proton dark background */
-  --nexus-surface: #2b2a33;
-  --nexus-border: #3f3e47;
-  --nexus-text: #cfcfd8;
-  --nexus-text-bright: #fbfbfe;
-  --nexus-success: #058b00;          /* Mozilla green */
-  --nexus-warning: #ffbd4f;          /* Mozilla yellow */
-  --nexus-error: #ff4f5e;            /* Mozilla red */
-  --nexus-info: #0060df;             /* Mozilla blue */
+  --ep-primary: #0ea5e9;              /* Sky blue — primary accent */
+  --ep-primary-hover: #0284c7;
+  --ep-bg: #0f172a;                    /* Slate 900 */
+  --ep-surface: #1e293b;
+  --ep-border: #334155;
+  --ep-text: #cbd5e1;
+  --ep-text-bright: #f8fafc;
+  --ep-success: #10b981;
+  --ep-warning: #f59e0b;
+  --ep-error: #ef4444;
+  --ep-info: #0ea5e9;
 }
 
 * {
@@ -26,8 +26,8 @@
 
 body {
   font-family: 'Fira Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-  background: var(--nexus-bg);
-  color: var(--nexus-text);
+  background: var(--ep-bg);
+  color: var(--ep-text);
   font-size: 13px;
   line-height: 1.5;
   overflow-x: hidden;
@@ -53,18 +53,18 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--nexus-border);
+  background: var(--ep-border);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #5b5b66;
+  background: #475569;
 }
 
 /* ─── Markdown Rendering ───────────────────────────────────────────────────── */
 
 .markdown-content h1, .markdown-content h2, .markdown-content h3 {
-  color: var(--nexus-text-bright);
+  color: var(--ep-text-bright);
   margin-top: 0.75em;
   margin-bottom: 0.25em;
 }
@@ -83,7 +83,7 @@ body {
 }
 
 .markdown-content code {
-  background: rgba(253, 126, 20, 0.15);       /* Firefox orange tint */
+  background: rgba(14, 165, 233, 0.15);
   padding: 0.1em 0.3em;
   border-radius: 3px;
   font-size: 0.9em;
@@ -91,7 +91,7 @@ body {
 }
 
 .markdown-content pre {
-  background: var(--nexus-bg);
+  background: var(--ep-bg);
   padding: 0.75em;
   border-radius: 6px;
   overflow-x: auto;
@@ -99,7 +99,7 @@ body {
 }
 
 .markdown-content a {
-  color: var(--nexus-primary);
+  color: var(--ep-primary);
   text-decoration: none;
 }
 
@@ -118,7 +118,7 @@ body {
   background: linear-gradient(
     90deg,
     transparent 25%,
-    rgba(253, 126, 20, 0.1) 50%,            /* Firefox orange shimmer */
+    rgba(14, 165, 233, 0.1) 50%,
     transparent 75%
   );
   background-size: 200% 100%;
@@ -137,10 +137,10 @@ body {
 .typing-dot:nth-child(2) { animation-delay: 0.2s; }
 .typing-dot:nth-child(3) { animation-delay: 0.4s; }
 
-/* ─── Firefox Flame Gradient Utility ───────────────────────────────────────── */
+/* ─── ExtensionPrime gradient utility ──────────────────────────────────────── */
 
-.firefox-flame {
-  background: linear-gradient(135deg, #ff922b 0%, #ff4f5e 50%, #9059ff 100%);
+.ep-gradient-text {
+  background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 50%, #8b5cf6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

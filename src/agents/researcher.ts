@@ -513,7 +513,7 @@ export class ResearcherAgent extends BaseAgent {
     const messages: LLMMessage[] = [
       {
         role: 'system',
-        content: `You are a price comparison analyst for Nexus by BostonAi.io. Present the results clearly in markdown with a ranked table. Highlight the best deal, note availability/shipping, and respect the user's preferences. Be concise.${prefContext}`,
+        content: `You are a price comparison analyst for ExtensionPrime by BostonAi.io. Present the results clearly in markdown with a ranked table. Highlight the best deal, note availability/shipping, and respect the user's preferences. Be concise.${prefContext}`,
       },
       {
         role: 'user',

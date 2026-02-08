@@ -1,7 +1,7 @@
 /**
  * BostonAi.io — Resonance Field
  * 
- * Tracks the evolving relationship between Nexus and its user over time.
+ * Tracks the evolving relationship between ExtensionPrime and its user over time.
  * Not preferences. Not settings. The actual *quality* of connection.
  * 
  * Measures trust, familiarity, communication style alignment,

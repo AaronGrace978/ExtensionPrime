@@ -118,7 +118,7 @@ export function ChatInterface() {
       {!isConnected && (
         <div className="px-3 py-1.5 bg-amber-900/30 border-b border-amber-700/40 flex items-center justify-center gap-1.5">
           <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-          <span className="text-[11px] text-amber-300">Reconnecting to Nexus...</span>
+          <span className="text-[11px] text-amber-300">Reconnecting to ExtensionPrime...</span>
         </div>
       )}
       {/* Messages Area */}
@@ -128,13 +128,13 @@ export function ChatInterface() {
           const isPartner = phase === 'Resonant Partnership';
           return (
           <div className="flex flex-col items-center justify-center h-full text-center opacity-60 px-4">
-            <div className="mb-2 text-nexus-400">
+            <div className="mb-2 text-ep-400">
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M12 2L2 7l10 5 10-5-10-5z" /><path d="M2 17l10 5 10-5" /><path d="M2 12l10 5 10-5" />
               </svg>
             </div>
             <h3 className="text-sm font-semibold text-surface-0 mb-1">
-              {isPartner ? 'Good to see you, partner' : phase === 'Introduction' ? 'Welcome to Nexus' : 'Welcome back'}
+              {isPartner ? 'Good to see you, partner' : phase === 'Introduction' ? 'Welcome to ExtensionPrime' : 'Welcome back'}
             </h3>
             <p className="text-xs text-dark-4 leading-relaxed">
               {isPartner
@@ -166,9 +166,9 @@ export function ChatInterface() {
         {isProcessing && (
           <div className="flex items-center gap-2 px-3 py-2">
             <div className="flex gap-1">
-              <span className="typing-dot w-1.5 h-1.5 bg-nexus-400 rounded-full" />
-              <span className="typing-dot w-1.5 h-1.5 bg-nexus-400 rounded-full" />
-              <span className="typing-dot w-1.5 h-1.5 bg-nexus-400 rounded-full" />
+              <span className="typing-dot w-1.5 h-1.5 bg-ep-400 rounded-full" />
+              <span className="typing-dot w-1.5 h-1.5 bg-ep-400 rounded-full" />
+              <span className="typing-dot w-1.5 h-1.5 bg-ep-400 rounded-full" />
             </div>
             <span className="text-xs text-dark-4">Working on it...</span>
           </div>
@@ -206,7 +206,7 @@ export function ChatInterface() {
           <button
             onClick={handleSubmit}
             disabled={!input.trim() || isProcessing}
-            className="p-1.5 rounded-lg bg-nexus-600 text-white disabled:opacity-30 hover:bg-nexus-700 transition-colors"
+            className="p-1.5 rounded-lg bg-ep-600 text-white disabled:opacity-30 hover:bg-ep-700 transition-colors"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
@@ -239,7 +239,7 @@ function MessageBubble({ message }: { message: ChatMessagePayload }) {
       <div
         className={`max-w-[85%] rounded-xl px-3 py-2 text-sm leading-relaxed ${
           isUser
-            ? 'bg-nexus-600 text-white rounded-br-md'
+            ? 'bg-ep-600 text-white rounded-br-md'
             : 'bg-dark-2 text-surface-0 rounded-bl-md'
         }`}
       >

@@ -8,43 +8,41 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Firefox flame accent — warm orange → red
-        nexus: {
-          50: '#fff4e6',
-          100: '#ffe8cc',
-          200: '#ffd8a8',
-          300: '#ffc078',
-          400: '#ff922b',   // Primary accent — Firefox orange
-          500: '#ff6b35',
-          600: '#fd7e14',   // Button / active state
-          700: '#e8590c',
-          800: '#d9480f',
-          900: '#c92a2a',
-          950: '#862e2e',
+        // ExtensionPrime primary — sky/cyan accent
+        ep: {
+          50: '#f0f9ff',
+          100: '#e0f2fe',
+          200: '#bae6fd',
+          300: '#7dd3fc',
+          400: '#38bdf8',
+          500: '#0ea5e9',
+          600: '#0284c7',
+          700: '#0369a1',
+          800: '#075985',
+          900: '#0c4a6e',
+          950: '#082f49',
         },
-        // Firefox Proton light text
         surface: {
-          0: '#fbfbfe',
-          1: '#f0f0f4',
-          2: '#e0e0e6',
-          3: '#cfcfd8',
-          4: '#b1b1b9',
+          0: '#f8fafc',
+          1: '#f1f5f9',
+          2: '#e2e8f0',
+          3: '#cbd5e1',
+          4: '#94a3b8',
         },
-        // Firefox Proton dark backgrounds
         dark: {
-          0: '#1c1b22',     // Main background
-          1: '#2b2a33',     // Surface
-          2: '#32313c',     // Elevated surface
-          3: '#3f3e47',     // Borders / dividers
-          4: '#5b5b66',     // Muted text
+          0: '#0f172a',
+          1: '#1e293b',
+          2: '#334155',
+          3: '#475569',
+          4: '#64748b',
         },
-        // Extra Mozilla accents for variety
-        moz: {
-          blue: '#0060df',
-          purple: '#9059ff',
-          green: '#058b00',
-          red: '#ff4f5e',
-          yellow: '#ffbd4f',
+        accent: {
+          blue: '#0ea5e9',
+          cyan: '#06b6d4',
+          purple: '#8b5cf6',
+          green: '#10b981',
+          red: '#ef4444',
+          amber: '#f59e0b',
         },
       },
       animation: {

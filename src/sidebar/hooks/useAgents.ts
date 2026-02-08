@@ -25,7 +25,7 @@ function connect(): chrome.runtime.Port {
     reconnectTimer = null;
   }
 
-  port = chrome.runtime.connect({ name: 'nexus-sidebar' });
+  port = chrome.runtime.connect({ name: 'extensionprime-sidebar' });
   reconnectAttempts = 0;
   notifyConnection(true);
 

@@ -1,11 +1,8 @@
-# Nexus by BostonAi.io — The Universal Web Agent
-
-<img width="2752" height="1536" alt="Generated_image" src="https://github.com/user-attachments/assets/4b515139-3fde-468e-9030-ee9d9a04901f" />
-
+# ExtensionPrime — The Universal Web Agent
 
 **Bring Your Own AI to Every Website.**
 
-Nexus is a multi-agent browser extension that gives users a portable, permission-first AI companion for the web. It coordinates five specialized agents to handle cross-site workflows, voice navigation, visual search, and preference-aware browsing — all mediated through a transparent permission system where the user is always in control.
+ExtensionPrime is a multi-agent browser extension that gives users a portable, permission-first AI companion for the web. It coordinates five specialized agents to handle cross-site workflows, voice navigation, visual search, and preference-aware browsing — all mediated through a transparent permission system where the user is always in control.
 
 Built for the **Hack-Nation 2026 Global AI Hackathon** (Mozilla Web Agent API Challenge) by **BostonAi.io**.
 
@@ -35,7 +32,7 @@ Orchestrator Agent
     +--> Navigator Agent     -- page interaction via content scripts
     +--> Researcher Agent    -- cross-site extraction via Tabstack
     +--> Memory Agent        -- preferences & history via IndexedDB
-    +--> Guardian Agent      -- permission enforcement & audit logging
+    +--> Guardian Agent       -- permission enforcement & audit logging
 ```
 
 ### Capability Tiers
@@ -50,7 +47,7 @@ Orchestrator Agent
 
 ## Permission System
 
-Nexus's key differentiator is its permission-first design:
+ExtensionPrime's key differentiator is its permission-first design:
 
 - **5 Permission Levels:** READ_ONLY → NAVIGATE → INTERACT → SUBMIT → PURCHASE
 - **Scoped** per-task, per-site, per-agent
@@ -117,7 +114,7 @@ npm run build
 
 ### Configuration
 
-1. Click the Nexus icon to open the sidebar
+1. Click the ExtensionPrime icon to open the sidebar
 2. Go to **Settings** tab
 3. Choose your LLM provider (OpenAI, Anthropic, or Ollama)
 4. Enter your API key
@@ -163,5 +160,3 @@ src/
 ## License
 
 MIT
-
-

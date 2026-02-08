@@ -39,7 +39,7 @@ export function ActionLog() {
             onClick={() => setFilter(f)}
             className={`text-[10px] px-2 py-0.5 rounded-md capitalize transition-colors ${
               filter === f
-                ? 'bg-nexus-600/20 text-nexus-400'
+                ? 'bg-ep-600/20 text-ep-400'
                 : 'text-dark-4 hover:text-surface-3'
             }`}
           >

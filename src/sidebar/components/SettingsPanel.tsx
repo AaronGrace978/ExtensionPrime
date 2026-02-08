@@ -233,7 +233,7 @@ export function SettingsPanel() {
                   className="mt-0.5 w-full text-xs bg-dark-1 text-surface-0 border border-dark-3 rounded-md px-2 py-1.5 placeholder-dark-4"
                 />
                 <p className="text-[10px] text-dark-4 mt-0.5">
-                  <a href="https://docs.ollama.com/cloud" target="_blank" rel="noopener" className="text-nexus-400 hover:underline">Ollama Cloud</a>
+                  <a href="https://docs.ollama.com/cloud" target="_blank" rel="noopener" className="text-ep-400 hover:underline">Ollama Cloud</a>
                   {' '}— get key at ollama.com/settings/keys
                 </p>
               </label>
@@ -274,7 +274,7 @@ export function SettingsPanel() {
             />
             <p className="text-[10px] text-dark-4 mt-0.5">
               Get your key at{' '}
-              <a href="https://console.tabstack.ai" target="_blank" rel="noopener" className="text-nexus-400 hover:underline">
+              <a href="https://console.tabstack.ai" target="_blank" rel="noopener" className="text-ep-400 hover:underline">
                 console.tabstack.ai
               </a>
             </p>
@@ -293,7 +293,7 @@ export function SettingsPanel() {
                 </p>
               </div>
               <div
-                className={`relative w-9 h-5 rounded-full transition-colors ${pcEnabled ? 'bg-nexus-600' : 'bg-dark-3'}`}
+                className={`relative w-9 h-5 rounded-full transition-colors ${pcEnabled ? 'bg-ep-600' : 'bg-dark-3'}`}
                 onClick={() => setPcEnabled(!pcEnabled)}
               >
                 <div
@@ -309,11 +309,11 @@ export function SettingsPanel() {
                   <div>
                     <span className="text-[11px] text-surface-3">Auto-suggest on product pages</span>
                     <p className="text-[10px] text-dark-4 leading-tight mt-0.5">
-                      Nexus will offer to compare prices when it detects a product page
+                      ExtensionPrime will offer to compare prices when it detects a product page
                     </p>
                   </div>
                   <div
-                    className={`relative w-9 h-5 rounded-full transition-colors ${pcAutoCompare ? 'bg-nexus-600' : 'bg-dark-3'}`}
+                    className={`relative w-9 h-5 rounded-full transition-colors ${pcAutoCompare ? 'bg-ep-600' : 'bg-dark-3'}`}
                     onClick={() => setPcAutoCompare(!pcAutoCompare)}
                   >
                     <div
@@ -376,7 +376,7 @@ export function SettingsPanel() {
                         key={site.id}
                         className={`flex items-center justify-between px-2 py-1.5 rounded-md border transition-colors ${
                           site.enabled
-                            ? 'bg-nexus-600/10 border-nexus-600/30 text-surface-0'
+                            ? 'bg-ep-600/10 border-ep-600/30 text-surface-0'
                             : 'bg-dark-2 border-dark-3 text-dark-4'
                         }`}
                       >
@@ -385,7 +385,7 @@ export function SettingsPanel() {
                             type="checkbox"
                             checked={site.enabled}
                             onChange={() => toggleSite(site.id)}
-                            className="w-3.5 h-3.5 rounded border-dark-3 text-nexus-600 focus:ring-nexus-500"
+                            className="w-3.5 h-3.5 rounded border-dark-3 text-ep-600 focus:ring-ep-500"
                           />
                           <span className="text-[11px] font-medium">{site.name}</span>
                         </label>
@@ -437,7 +437,7 @@ export function SettingsPanel() {
         {/* Permission Defaults */}
         <Section title="Permission Defaults">
           <p className="text-[11px] text-dark-4 leading-relaxed">
-            Nexus uses a tiered permission system. By default:
+            ExtensionPrime uses a tiered permission system. By default:
           </p>
           <ul className="text-[11px] text-dark-4 space-y-0.5 mt-1 list-disc pl-4">
             <li><strong className="text-surface-3">Read Only</strong> -- auto-granted (30 min)</li>
@@ -449,20 +449,20 @@ export function SettingsPanel() {
         </Section>
 
         {/* About */}
-        <Section title="About Nexus">
+        <Section title="About ExtensionPrime">
           <div className="bg-dark-2 rounded-lg p-3 border border-dark-3 space-y-2">
             <p className="text-xs font-semibold firefox-flame">
-              Nexus by BostonAi.io
+              ExtensionPrime by BostonAi.io
             </p>
             <p className="text-[11px] text-dark-4 leading-relaxed">
-              Built for the <strong className="text-nexus-400">Mozilla Web Agent API Hackathon</strong> —
-              <em> Bring Your Own AI to Every Website</em>. Nexus treats AI as a
+              Built for the <strong className="text-ep-400">Mozilla Web Agent API Hackathon</strong> —
+              <em> Bring Your Own AI to Every Website</em>. ExtensionPrime treats AI as a
               browser capability with permission-first design, multi-agent coordination,
               and layered memory.
             </p>
             <div className="flex items-center gap-3 pt-1 border-t border-dark-3">
               <span className="text-[10px] text-dark-4">v1.0.0</span>
-              <a href="https://bostonai.io" target="_blank" rel="noopener" className="text-[10px] text-nexus-400 hover:underline">
+              <a href="https://bostonai.io" target="_blank" rel="noopener" className="text-[10px] text-ep-400 hover:underline">
                 BostonAi.io
               </a>
               <a href="https://mozilla.org" target="_blank" rel="noopener" className="text-[10px] text-moz-blue hover:underline">
@@ -480,7 +480,7 @@ export function SettingsPanel() {
           className={`w-full py-2 rounded-lg text-sm font-medium transition-all ${
             saved
               ? 'bg-green-500/20 text-green-400'
-              : 'bg-nexus-600 text-white hover:bg-nexus-700'
+              : 'bg-ep-600 text-white hover:bg-ep-700'
           }`}
         >
           {saved ? '✓ Saved' : 'Save Settings'}

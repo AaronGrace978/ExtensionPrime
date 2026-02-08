@@ -2,8 +2,8 @@
 // Draws colored overlays on elements being interacted with by agents,
 // so the user can see exactly what the agent is touching.
 
-const HIGHLIGHT_CLASS = 'nexus-highlight';
-const OVERLAY_ID = 'nexus-highlight-overlay';
+const HIGHLIGHT_CLASS = 'ep-highlight';
+const OVERLAY_ID = 'ep-highlight-overlay';
 
 interface HighlightConfig {
   selector: string;
@@ -22,10 +22,10 @@ const AGENT_COLORS: Record<string, string> = {
 
 // Inject styles
 function ensureStyles(): void {
-  if (document.getElementById('nexus-highlight-styles')) return;
+  if (document.getElementById('ep-highlight-styles')) return;
 
   const style = document.createElement('style');
-  style.id = 'nexus-highlight-styles';
+  style.id = 'ep-highlight-styles';
   style.textContent = `
     .${HIGHLIGHT_CLASS} {
       outline: 2px solid rgba(76, 110, 245, 0.8) !important;
@@ -35,7 +35,7 @@ function ensureStyles(): void {
     }
     
     .${HIGHLIGHT_CLASS}::after {
-      content: attr(data-nexus-label);
+      content: attr(data-ep-label);
       position: absolute;
       top: -24px;
       left: 0;
@@ -50,11 +50,11 @@ function ensureStyles(): void {
       pointer-events: none;
     }
     
-    .nexus-highlight-pulse {
-      animation: nexus-pulse 1.5s ease-in-out infinite !important;
+    .ep-highlight-pulse {
+      animation: ep-pulse 1.5s ease-in-out infinite !important;
     }
     
-    @keyframes nexus-pulse {
+    @keyframes ep-pulse {
       0%, 100% { outline-color: rgba(76, 110, 245, 0.8); }
       50% { outline-color: rgba(76, 110, 245, 0.3); }
     }
@@ -82,7 +82,7 @@ export function highlightElement(config: HighlightConfig): () => void {
   // Apply highlight
   htmlEl.classList.add(HIGHLIGHT_CLASS);
   if (config.label) {
-    htmlEl.setAttribute('data-nexus-label', config.label);
+    htmlEl.setAttribute('data-ep-label', config.label);
   }
 
   // Set custom color via inline style
@@ -101,8 +101,8 @@ export function highlightElement(config: HighlightConfig): () => void {
   }
 
   function cleanup() {
-    htmlEl.classList.remove(HIGHLIGHT_CLASS, 'nexus-highlight-pulse');
-    htmlEl.removeAttribute('data-nexus-label');
+    htmlEl.classList.remove(HIGHLIGHT_CLASS, 'ep-highlight-pulse');
+    htmlEl.removeAttribute('data-ep-label');
     htmlEl.style.outlineColor = originalOutline;
     if (timer) clearTimeout(timer);
   }
@@ -127,8 +127,8 @@ export function highlightForAgent(
 export function clearAllHighlights(): void {
   const elements = document.querySelectorAll(`.${HIGHLIGHT_CLASS}`);
   elements.forEach((el) => {
-    el.classList.remove(HIGHLIGHT_CLASS, 'nexus-highlight-pulse');
-    el.removeAttribute('data-nexus-label');
+    el.classList.remove(HIGHLIGHT_CLASS, 'ep-highlight-pulse');
+    el.removeAttribute('data-ep-label');
   });
 
   const overlay = document.getElementById(OVERLAY_ID);

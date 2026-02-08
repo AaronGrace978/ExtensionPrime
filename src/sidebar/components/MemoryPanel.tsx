@@ -26,7 +26,7 @@ export function MemoryPanel() {
           onClick={() => setActiveTab('preferences')}
           className={`text-xs px-3 py-1 rounded-md transition-colors ${
             activeTab === 'preferences'
-              ? 'bg-nexus-600/20 text-nexus-400'
+              ? 'bg-ep-600/20 text-ep-400'
               : 'text-dark-4 hover:text-surface-3'
           }`}
         >
@@ -36,7 +36,7 @@ export function MemoryPanel() {
           onClick={() => setActiveTab('history')}
           className={`text-xs px-3 py-1 rounded-md transition-colors ${
             activeTab === 'history'
-              ? 'bg-nexus-600/20 text-nexus-400'
+              ? 'bg-ep-600/20 text-ep-400'
               : 'text-dark-4 hover:text-surface-3'
           }`}
         >
@@ -80,7 +80,7 @@ export function MemoryPanel() {
         {activeTab === 'preferences' && (
           <button
             onClick={() => setShowAddForm(true)}
-            className="text-[11px] px-3 py-1.5 bg-nexus-600/20 text-nexus-400 rounded-md hover:bg-nexus-600/30"
+            className="text-[11px] px-3 py-1.5 bg-ep-600/20 text-ep-400 rounded-md hover:bg-ep-600/30"
           >
             + Add Preference
           </button>
@@ -112,7 +112,7 @@ function PreferencesList({
       <div className="text-center py-8">
         <p className="text-xs text-dark-4 mb-2">No preferences saved yet.</p>
         <p className="text-[11px] text-dark-4">
-          Tell Nexus about your budget, preferred brands, or accessibility needs.
+          Tell ExtensionPrime about your budget, preferred brands, or accessibility needs.
         </p>
       </div>
     );
@@ -258,7 +258,7 @@ function AddPreferenceForm({
             }
           }}
           disabled={!key || !value}
-          className="flex-1 py-1.5 bg-nexus-600 text-white rounded-md text-xs disabled:opacity-30"
+          className="flex-1 py-1.5 bg-ep-600 text-white rounded-md text-xs disabled:opacity-30"
         >
           Save
         </button>

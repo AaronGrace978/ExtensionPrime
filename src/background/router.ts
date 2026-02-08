@@ -128,7 +128,7 @@ class MessageRouter {
 
     // Listen for sidebar connections
     chrome.runtime.onConnect.addListener((port) => {
-      if (port.name === 'nexus-sidebar') {
+      if (port.name === 'extensionprime-sidebar') {
         this.sidebarPort = port;
         port.onMessage.addListener((msg) => this.handleSidebarMessage(msg));
         port.onDisconnect.addListener(() => {
@@ -159,8 +159,8 @@ class MessageRouter {
   private async _doInitialize(): Promise<void> {
     // Restore chat history from session storage (survives sidebar reloads)
     try {
-      const stored = await chrome.storage.session.get('nexus_chat_history');
-      const history = stored.nexus_chat_history as ChatMessagePayload[] | undefined;
+      const stored = await chrome.storage.session.get('ep_chat_history');
+      const history = stored.ep_chat_history as ChatMessagePayload[] | undefined;
       if (history?.length) {
         this.chatHistory = history;
       }
@@ -425,7 +425,7 @@ class MessageRouter {
     try {
       // Keep the last 200 messages to avoid hitting storage limits
       const toStore = this.chatHistory.slice(-200);
-      chrome.storage.session.set({ nexus_chat_history: toStore });
+      chrome.storage.session.set({ ep_chat_history: toStore });
     } catch {
       // Ignore storage errors
     }

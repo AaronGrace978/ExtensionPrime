@@ -3,7 +3,7 @@ import { generateId } from '../shared/utils';
 
 // ─── Database Schema ──────────────────────────────────────────────────────────
 
-interface NexusDB extends DBSchema {
+interface ExtensionPrimeDB extends DBSchema {
   preferences: {
     key: string;
     value: UserPreference;
@@ -74,14 +74,14 @@ export interface SettingEntry {
 
 // ─── Memory Store ─────────────────────────────────────────────────────────────
 
-const DB_NAME = 'nexus-memory';
+const DB_NAME = 'extensionprime-memory';
 const DB_VERSION = 1;
 
 class MemoryStore {
-  private db: IDBPDatabase<NexusDB> | null = null;
+  private db: IDBPDatabase<ExtensionPrimeDB> | null = null;
   private initPromise: Promise<void> | null = null;
 
-  private async getDB(): Promise<IDBPDatabase<NexusDB>> {
+  private async getDB(): Promise<IDBPDatabase<ExtensionPrimeDB>> {
     if (this.db) return this.db;
     if (!this.initPromise) {
       this.initPromise = this.init();
@@ -91,7 +91,7 @@ class MemoryStore {
   }
 
   private async init(): Promise<void> {
-    this.db = await openDB<NexusDB>(DB_NAME, DB_VERSION, {
+    this.db = await openDB<ExtensionPrimeDB>(DB_NAME, DB_VERSION, {
       upgrade(db) {
         // Preferences store
         const prefStore = db.createObjectStore('preferences', { keyPath: 'id' });

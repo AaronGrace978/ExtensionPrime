@@ -1,5 +1,5 @@
 /**
- * BostonAi.io — Nexus Orchestrator
+ * BostonAi.io — ExtensionPrime Orchestrator
  * 
  * The nerve center. Decomposes user intent, dispatches to specialists,
  * and merges results — enhanced with layered memory, echo detection,
@@ -187,8 +187,8 @@ class Orchestrator extends BaseAgent {
         if (fastResponse) {
           // Save to history
           await memoryStore.addHistory({
-            url: this.currentPageContext?.url ?? 'nexus://workflow',
-            domain: this.currentPageContext?.domain ?? 'nexus',
+            url: this.currentPageContext?.url ?? 'extensionprime://workflow',
+            domain: this.currentPageContext?.domain ?? 'extensionprime',
             title: text,
             summary: fastResponse,
             action: 'fast_answer',
@@ -250,8 +250,8 @@ class Orchestrator extends BaseAgent {
 
       // Step 5: Save to history
       await memoryStore.addHistory({
-        url: 'nexus://workflow',
-        domain: 'nexus',
+        url: 'extensionprime://workflow',
+        domain: 'extensionprime',
         title: text,
         summary: finalResponse,
         action: 'workflow',
@@ -355,7 +355,7 @@ For price comparisons, use the standard "compare" action with explicit URLs.`;
     const messages: LLMMessage[] = [
       {
         role: 'system',
-        content: `You are the Nexus orchestrator by BostonAi.io. Decompose the user's intent into subtasks for specialist agents.
+        content: `You are the ExtensionPrime orchestrator by BostonAi.io. Decompose the user's intent into subtasks for specialist agents.
 
 Available agents:
 - navigator: ONLY for interacting with the user's CURRENT browser tab (read page, click, fill forms, scroll). Actions: read_page, navigate, click, fill, scroll, analyze_page, add_to_cart.
@@ -549,7 +549,7 @@ Respond with ONLY a JSON object in this exact format:
     const messages: LLMMessage[] = [
       {
         role: 'system',
-        content: `You are Nexus by BostonAi.io. The user is asking about a web page they're currently viewing. Answer their question using the page content if provided, or your knowledge of the site if not. Be concise and helpful. Use markdown formatting.
+        content: `You are ExtensionPrime by BostonAi.io. The user is asking about a web page they're currently viewing. Answer their question using the page content if provided, or your knowledge of the site if not. Be concise and helpful. Use markdown formatting.
 
 Page URL: ${this.currentPageContext.url}
 Page Title: ${this.currentPageContext.title}
@@ -664,7 +664,7 @@ Domain: ${domain}`,
     const messages: LLMMessage[] = [
       {
         role: 'system',
-        content: `You are the Nexus orchestrator synthesizing results. Create a clear, helpful response for the user based on the task results. Be concise but thorough. If some tasks failed, acknowledge it and present what succeeded. Format nicely with markdown.`,
+        content: `You are the ExtensionPrime orchestrator synthesizing results. Create a clear, helpful response for the user based on the task results. Be concise but thorough. If some tasks failed, acknowledge it and present what succeeded. Format nicely with markdown.`,
       },
       {
         role: 'user',

@@ -145,7 +145,7 @@ export class GuardianAgent extends BaseAgent {
       });
       return {
         allowed: false,
-        reason: `This action is on Nexus's safety list and cannot be automated: "${action}". Please perform this action manually.`,
+        reason: `This action is on ExtensionPrime's safety list and cannot be automated: "${action}". Please perform this action manually.`,
       };
     }
 

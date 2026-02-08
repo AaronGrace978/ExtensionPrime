@@ -45,7 +45,7 @@ export function ResonancePanel() {
             onClick={() => setSubView(s.id)}
             className={`text-[10px] px-2 py-1 rounded-md transition-colors ${
               subView === s.id
-                ? 'bg-nexus-600/20 text-nexus-400'
+                ? 'bg-ep-600/20 text-ep-400'
                 : 'text-dark-4 hover:text-surface-3'
             }`}
           >
@@ -92,14 +92,14 @@ function ConnectionView({ metrics }: { metrics: ConnectionMetrics }) {
         <div className="text-[10px] text-dark-4 uppercase tracking-wider mb-1">Connection Phase</div>
         {isPartner ? (
           <>
-            <div className="text-sm font-bold text-nexus-400">Resonant Partnership</div>
-            <div className="text-[10px] text-nexus-400/80 mt-1">
-              You and Nexus are in sync. I’ve got your back.
+            <div className="text-sm font-bold text-ep-400">Resonant Partnership</div>
+            <div className="text-[10px] text-ep-400/80 mt-1">
+              You and ExtensionPrime are in sync. I’ve got your back.
             </div>
           </>
         ) : (
           <>
-            <div className="text-sm font-bold text-nexus-400">{phase}</div>
+            <div className="text-sm font-bold text-ep-400">{phase}</div>
             <div className="text-[10px] text-dark-4 mt-1">
               Session #{metrics.sessionCount} | {metrics.totalInteractions} total interactions
             </div>
@@ -108,7 +108,7 @@ function ConnectionView({ metrics }: { metrics: ConnectionMetrics }) {
               <div className="text-[9px] text-dark-4 uppercase tracking-wider mb-1">Path to Partner</div>
               <div className="h-1.5 bg-dark-3 rounded-full overflow-hidden">
                 <div
-                  className="h-full bg-nexus-500 rounded-full transition-all duration-500"
+                  className="h-full bg-ep-500 rounded-full transition-all duration-500"
                   style={{ width: `${progressToPartner}%` }}
                 />
               </div>
@@ -126,7 +126,7 @@ function ConnectionView({ metrics }: { metrics: ConnectionMetrics }) {
         <MetricBar label="Familiarity" value={metrics.familiarityIndex} color="bg-moz-blue" />
         <MetricBar label="Communication Sync" value={metrics.communicationSync} color="bg-moz-purple" />
         <MetricBar label="Emotional Resonance" value={metrics.emotionalResonance} color="bg-moz-yellow" />
-        <MetricBar label="Overall Depth" value={metrics.overallDepth} color="bg-nexus-400" />
+        <MetricBar label="Overall Depth" value={metrics.overallDepth} color="bg-ep-400" />
       </div>
 
       {/* Communication Style */}
@@ -180,7 +180,7 @@ function MemoryLayersView({ stats }: { stats: Record<string, number> }) {
               </span>
               <span className="text-xs font-medium text-surface-0">{layer.label}</span>
             </div>
-            <span className="text-xs font-mono text-nexus-400">{stats[layer.key] ?? 0}</span>
+            <span className="text-xs font-mono text-ep-400">{stats[layer.key] ?? 0}</span>
           </div>
           <p className="text-[10px] text-dark-4 pl-7">{layer.desc}</p>
         </div>

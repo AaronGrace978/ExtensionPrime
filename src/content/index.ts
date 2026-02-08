@@ -5,7 +5,7 @@ import { ExtMessageType } from '../shared/messages';
 
 // ─── Content Script Entry Point ───────────────────────────────────────────────
 
-console.log('[Nexus] Content script loaded');
+console.log('[ExtensionPrime] Content script loaded');
 
 // Listen for messages from background
 chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {

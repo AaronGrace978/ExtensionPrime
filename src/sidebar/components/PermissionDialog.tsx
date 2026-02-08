@@ -118,7 +118,7 @@ function PermissionActions({
               onClick={() => setSelectedDuration(opt)}
               className={`text-[11px] px-2 py-1 rounded-md border transition-colors ${
                 selectedDuration.value === opt.value
-                  ? 'bg-nexus-600/20 border-nexus-500 text-nexus-400'
+                  ? 'bg-ep-600/20 border-ep-500 text-ep-400'
                   : 'border-dark-3 text-dark-4 hover:border-dark-4'
               }`}
             >
@@ -145,7 +145,7 @@ function PermissionActions({
               selectedDuration.singleUse,
             )
           }
-          className="flex-1 py-2 rounded-lg bg-nexus-600 text-white hover:bg-nexus-700 text-sm font-medium transition-colors"
+          className="flex-1 py-2 rounded-lg bg-ep-600 text-white hover:bg-ep-700 text-sm font-medium transition-colors"
         >
           Allow
         </button>

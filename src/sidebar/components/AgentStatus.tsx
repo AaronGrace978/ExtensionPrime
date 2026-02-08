@@ -80,7 +80,7 @@ export function AgentStatusPanel() {
           <p className="text-xs text-dark-4 truncate">{workflow.userIntent}</p>
           <div className="flex items-center gap-2 mt-1">
             <span className={`text-[10px] px-1.5 py-0.5 rounded ${
-              workflow.status === 'in_progress' ? 'bg-nexus-600/20 text-nexus-400' :
+              workflow.status === 'in_progress' ? 'bg-ep-600/20 text-ep-400' :
               workflow.status === 'completed' ? 'bg-green-500/20 text-green-400' :
               workflow.status === 'failed' ? 'bg-red-500/20 text-red-400' :
               'bg-dark-3 text-dark-4'
@@ -131,7 +131,7 @@ export function AgentStatusPanel() {
                 </p>
               )}
               {activity?.currentTask && (
-                <p className="text-[11px] text-nexus-400 mt-0.5 truncate pl-6">
+                <p className="text-[11px] text-ep-400 mt-0.5 truncate pl-6">
                   {activity.currentTask}
                 </p>
               )}
@@ -154,7 +154,7 @@ export function AgentStatusPanel() {
               >
                 <span className={`w-4 h-4 flex items-center justify-center rounded-full text-[10px] ${
                   task.status === 'completed' ? 'bg-green-500/20 text-green-400' :
-                  task.status === 'in_progress' ? 'bg-nexus-600/20 text-nexus-400' :
+                  task.status === 'in_progress' ? 'bg-ep-600/20 text-ep-400' :
                   task.status === 'failed' ? 'bg-red-500/20 text-red-400' :
                   'bg-dark-3 text-dark-4'
                 }`}>

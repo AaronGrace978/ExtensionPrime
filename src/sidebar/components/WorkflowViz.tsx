@@ -6,7 +6,7 @@ import { TaskStatus } from '../../agents/types';
 
 const STATUS_CONFIG: Record<string, { icon: string; color: string; bg: string }> = {
   [TaskStatus.PENDING]: { icon: '○', color: 'text-dark-4', bg: 'bg-dark-3' },
-  [TaskStatus.IN_PROGRESS]: { icon: '◉', color: 'text-nexus-400', bg: 'bg-nexus-600/20' },
+  [TaskStatus.IN_PROGRESS]: { icon: '◉', color: 'text-ep-400', bg: 'bg-ep-600/20' },
   [TaskStatus.COMPLETED]: { icon: '✓', color: 'text-green-400', bg: 'bg-green-500/20' },
   [TaskStatus.FAILED]: { icon: '✕', color: 'text-red-400', bg: 'bg-red-500/20' },
   [TaskStatus.CANCELLED]: { icon: '—', color: 'text-dark-4', bg: 'bg-dark-3' },
@@ -37,7 +37,7 @@ export function WorkflowViz() {
         <div className="flex items-center gap-2">
           <div className="flex-1 h-1.5 bg-dark-3 rounded-full overflow-hidden">
             <div
-              className="h-full bg-nexus-500 rounded-full transition-all duration-500"
+              className="h-full bg-ep-500 rounded-full transition-all duration-500"
               style={{ width: `${progress}%` }}
             />
           </div>
