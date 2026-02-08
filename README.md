@@ -1,5 +1,7 @@
 # ExtensionPrime — The Universal Web Agent
 
+<img width="2912" height="1440" alt="Generated_image" src="https://github.com/user-attachments/assets/44b6c422-fa60-4e31-8612-ed1513156323" />
+
 **Bring Your Own AI to Every Website.**
 
 ExtensionPrime is a multi-agent browser extension that gives users a portable, permission-first AI companion for the web. It coordinates five specialized agents to handle cross-site workflows, voice navigation, visual search, and preference-aware browsing — all mediated through a transparent permission system where the user is always in control.
@@ -160,3 +162,4 @@ src/
 ## License
 
 MIT
+
