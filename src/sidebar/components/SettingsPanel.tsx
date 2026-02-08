@@ -455,8 +455,7 @@ export function SettingsPanel() {
               ExtensionPrime by BostonAi.io
             </p>
             <p className="text-[11px] text-dark-4 leading-relaxed">
-              Built for the <strong className="text-ep-400">Mozilla Web Agent API Hackathon</strong> —
-              <em> Bring Your Own AI to Every Website</em>. ExtensionPrime treats AI as a
+              <em>Bring Your Own AI to Every Website.</em> ExtensionPrime treats AI as a
               browser capability with permission-first design, multi-agent coordination,
               and layered memory.
             </p>
@@ -464,9 +463,6 @@ export function SettingsPanel() {
               <span className="text-[10px] text-dark-4">v1.0.0</span>
               <a href="https://bostonai.io" target="_blank" rel="noopener" className="text-[10px] text-ep-400 hover:underline">
                 BostonAi.io
-              </a>
-              <a href="https://mozilla.org" target="_blank" rel="noopener" className="text-[10px] text-moz-blue hover:underline">
-                Mozilla
               </a>
             </div>
           </div>

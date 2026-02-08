@@ -4,7 +4,7 @@
 
 ExtensionPrime is a multi-agent browser extension that gives users a portable, permission-first AI companion for the web. It coordinates five specialized agents to handle cross-site workflows, voice navigation, visual search, and preference-aware browsing — all mediated through a transparent permission system where the user is always in control.
 
-Built for the **Hack-Nation 2026 Global AI Hackathon** (Mozilla Web Agent API Challenge) by **BostonAi.io**.
+Built by **BostonAi.io**.
 
 ---
 
@@ -85,8 +85,8 @@ All price comparison uses **READ_ONLY** permissions per retailer domain. No data
 
 ```bash
 # Clone the repo
-git clone https://github.com/AaronGrace978/Hack-Nation-2026-Mozilla-Challenge.git
-cd Hack-Nation-2026-Mozilla-Challenge
+git clone https://github.com/AaronGrace978/ExtensionPrime.git
+cd ExtensionPrime
 
 # Install dependencies
 npm install

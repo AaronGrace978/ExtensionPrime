@@ -66,9 +66,6 @@ export function ResonancePanel() {
         <span className="text-[9px] text-dark-4 opacity-50">
           Memory Layer by BostonAi.io
         </span>
-        <span className="text-[9px] text-dark-4 opacity-50">
-          Mozilla Hackathon
-        </span>
       </div>
     </div>
   );

@@ -139,7 +139,7 @@ export function ChatInterface() {
             <p className="text-xs text-dark-4 leading-relaxed">
               {isPartner
                 ? "We're in sync. Tell me what you need — I'll anticipate, coordinate, and have your back."
-                : 'Your universal web agent — built for the Mozilla Web Agent API Hackathon. Tell me what you need — I\'ll coordinate across sites, remember your preferences, and always ask before acting.'}
+                : 'Your universal web agent. Tell me what you need — I\'ll coordinate across sites, remember your preferences, and always ask before acting.'}
             </p>
             <div className="mt-4 space-y-1.5 text-xs text-left w-full">
               <SuggestionChip

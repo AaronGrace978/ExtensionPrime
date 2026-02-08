@@ -7,6 +7,7 @@ import { SettingsPanel } from './components/SettingsPanel';
 import { PermissionDialog } from './components/PermissionDialog';
 import { WorkflowViz } from './components/WorkflowViz';
 import { ResonancePanel } from './components/ResonancePanel';
+import { EXTENSION_NAME } from '../shared/constants';
 
 // ─── SVG Icon Components ──────────────────────────────────────────────────────
 
@@ -59,18 +60,16 @@ export function App() {
   const [activityView, setActivityView] = useState<ActivityView>('agents');
 
   return (
-    <div className="flex flex-col h-screen bg-dark-0 text-surface-3">
-      {/* Header — ExtensionPrime */}
-      <header className="flex items-center justify-between px-3 py-2 border-b border-dark-3 bg-dark-1">
-        <div className="flex items-center gap-2">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-ep-400">
-            <path d="M12 2L2 7l10 5 10-5-10-5z" />
-            <path d="M2 17l10 5 10-5" />
-            <path d="M2 12l10 5 10-5" />
-          </svg>
-          <h1 className="text-sm font-bold ep-gradient-text tracking-tight">ExtensionPrime</h1>
+    <div className="flex flex-col h-screen bg-sidebar-bg text-sidebar-text">
+      {/* Header */}
+      <header className="flex items-center justify-between px-3 py-2.5 border-b border-sidebar-border bg-sidebar-header">
+        <div className="flex items-center gap-2.5">
+          <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-ep-600 font-bold text-ep-50 text-[11px] tracking-tighter shadow-sm">
+            EP
+          </div>
+          <h1 className="text-sm font-bold ep-gradient-text tracking-tight">{EXTENSION_NAME}</h1>
         </div>
-        <span className="text-[9px] text-dark-4 opacity-70 tracking-wide">BostonAi.io</span>
+        <span className="text-[9px] text-sidebar-muted tracking-wide">BostonAi.io</span>
       </header>
 
       {/* Content Area */}
@@ -79,7 +78,7 @@ export function App() {
         {activeTab === 'activity' && (
           <div className="flex flex-col h-full">
             {/* Sub-tabs */}
-            <div className="flex items-center gap-1 px-3 py-1.5 border-b border-dark-3 bg-dark-1">
+            <div className="flex items-center gap-1 px-3 py-1.5 border-b border-sidebar-border bg-sidebar-header">
               {([
                 { id: 'agents' as const, label: 'Agents' },
                 { id: 'workflow' as const, label: 'Workflow' },
@@ -92,7 +91,7 @@ export function App() {
                   className={`text-[11px] px-2.5 py-1 rounded-md transition-colors ${
                     activityView === sub.id
                       ? 'bg-ep-600/20 text-ep-400'
-                      : 'text-dark-4 hover:text-surface-3'
+                      : 'text-sidebar-muted hover:text-sidebar-text'
                   }`}
                 >
                   {sub.label}
@@ -112,7 +111,7 @@ export function App() {
       </main>
 
       {/* Tab Bar */}
-      <nav className="flex items-center border-t border-dark-3 bg-dark-1">
+      <nav className="flex items-center border-t border-sidebar-border bg-sidebar-header">
         {TABS.map((tab) => (
           <button
             key={tab.id}
@@ -120,7 +119,7 @@ export function App() {
             className={`flex-1 flex flex-col items-center gap-0.5 py-2 transition-colors ${
               activeTab === tab.id
                 ? 'text-ep-400'
-                : 'text-dark-4 hover:text-surface-3'
+                : 'text-sidebar-muted hover:text-sidebar-text'
             }`}
           >
             <span className="flex items-center justify-center">{tab.icon}</span>

@@ -36,6 +36,14 @@ const config: Config = {
           3: '#475569',
           4: '#64748b',
         },
+        // Sidebar — ExtensionPrime panel
+        sidebar: {
+          bg: '#0c1222',
+          header: '#131c2e',
+          border: '#1e3a5f',
+          text: '#cbd5e1',
+          muted: '#64748b',
+        },
         accent: {
           blue: '#0ea5e9',
           cyan: '#06b6d4',
